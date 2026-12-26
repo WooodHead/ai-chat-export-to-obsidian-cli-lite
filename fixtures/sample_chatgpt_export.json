@@ -1,0 +1,86 @@
+[
+  {
+    "id": "conv-chatgpt-001",
+    "title": "SQLite Indexing & Query Review",
+    "create_time": 1766534400,
+    "update_time": 1766534580,
+    "current_node": "n4",
+    "mapping": {
+      "n0": {
+        "id": "n0",
+        "parent": null,
+        "message": {
+          "author": { "role": "system" },
+          "create_time": 1766534399,
+          "content": { "parts": ["You are a helpful assistant."] }
+        }
+      },
+      "n1": {
+        "id": "n1",
+        "parent": "n0",
+        "message": {
+          "author": { "role": "user" },
+          "create_time": 1766534400,
+          "content": { "parts": ["How should I index a SQLite table filtered by status and sorted by created_at?"] }
+        }
+      },
+      "n2-old": {
+        "id": "n2-old",
+        "parent": "n1",
+        "message": {
+          "author": { "role": "assistant" },
+          "create_time": 1766534410,
+          "content": { "parts": ["Abandoned draft branch that should not appear."] }
+        }
+      },
+      "n2": {
+        "id": "n2",
+        "parent": "n1",
+        "message": {
+          "author": { "role": "assistant" },
+          "create_time": 1766534420,
+          "content": {
+            "parts": [
+              "Add a composite index matching your equality filter first, then the sort column:\n\n```sql\nCREATE INDEX idx_items_status_created ON items (status, created_at DESC);\n```\n\nVerify with `EXPLAIN QUERY PLAN`."
+            ]
+          }
+        }
+      },
+      "n3": {
+        "id": "n3",
+        "parent": "n2",
+        "message": {
+          "author": { "role": "user" },
+          "create_time": 1766534500,
+          "content": { "parts": ["Should I also include the title column?"] }
+        }
+      },
+      "n4": {
+        "id": "n4",
+        "parent": "n3",
+        "message": {
+          "author": { "role": "assistant" },
+          "create_time": 1766534580,
+          "content": { "parts": ["Only if the query selects `title` frequently and you want a covering index."] }
+        }
+      }
+    }
+  },
+  {
+    "id": "conv-chatgpt-002",
+    "title": "Single Ping",
+    "create_time": 1766448000,
+    "current_node": "m1",
+    "mapping": {
+      "m1": {
+        "id": "m1",
+        "parent": null,
+        "message": {
+          "author": { "role": "user" },
+          "create_time": 1766448000,
+          "content": { "parts": ["Hello"] }
+        }
+      }
+    }
+  }
+]
