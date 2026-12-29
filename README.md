@@ -28,18 +28,7 @@ python3 chat_export_to_vault.py --input path/to/conversations.json --output ./my
 python3 -m unittest discover -s tests -v
 ```
 
-## Companion Full Vault (Optional)
+## Live Companion Tools
 
-This CLI is open-sourced (MIT) from the **AI Chat & Research Workflow Vault (2026)**:
-
-| Component | This MIT Repo | Full 2026 Vault ($18.75 launch) |
-| --- | :---: | :---: |
-| Offline ChatGPT/Claude → Markdown CLI + tests | Included | Included |
-| Structured ChatGPT/Claude/Gemini workflows | — | **180 workflows (9 tracks)** |
-| Offline searchable HTML workbench + live `{{variable}}` editor | — | **Included** |
-| Notion / Airtable CSV + JSON import files | — | **Included** |
-| Personal & team commercial license | MIT CLI | **Full catalog license** |
-
-**[Preview 3 live workflows ($25 → $18.75 with `WELCOME25`)](https://windseed.app/ai-workflow-vault)**
-
-No account required · Instant Dodo Payments ZIP download · 14-day refund guarantee.
+- **Search & filter AI chat history right in your browser**: https://windseed.app/chatgpt-history-search?utm_source=github&utm_medium=readme&utm_campaign=obsidian_export_cli_lite
+- **All WindSeed apps & utilities**: https://windseed.app/apps?utm_source=github&utm_medium=readme&utm_campaign=obsidian_export_cli_lite
