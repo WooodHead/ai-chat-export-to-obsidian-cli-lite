@@ -32,3 +32,8 @@ python3 -m unittest discover -s tests -v
 
 - **Search & filter AI chat history right in your browser**: https://windseed.app/chatgpt-history-search?utm_source=github&utm_medium=readme&utm_campaign=obsidian_export_cli_lite
 - **All WindSeed apps & utilities**: https://windseed.app/apps?utm_source=github&utm_medium=readme&utm_campaign=obsidian_export_cli_lite
+
+## Related Tools
+
+- **ChatGPT History Search**: search exported conversations in-browser — https://windseed.app/chatgpt-history-search
+- **Free Remote Site Audit MCP**: `https://mcp.windtask.com/mcp` ([docs](https://mcp.windtask.com/))
